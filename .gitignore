@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+env.bak/
+venv.bak/
+*.log
+!logs/sample.log
+final_report.json
+security_alerts.csv
+.DS_Store
+.vscode/
